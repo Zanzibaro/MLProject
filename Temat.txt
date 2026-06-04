@@ -1,0 +1,19 @@
+6. Przewidywanie długości życia (regresja)
+Proszę użyć danych demograficznych i zdrowotnych do przewidywania oczekiwanej 
+długości życia na podstawie WHO Life Expectancy Data. Link do zbioru danych to:
+https://www.kaggle.com/datasets/kumarajarshi/life-expectancy-who
+Proszę użyć następujących algorytmów z toolboxa scikit-learn oraz tensorflow: 
+MLPRegressor, RandomForestRegressor, SVR, KNeighborsRegressor. Dodatkowo 
+proszę wykorzystać toolboxy pandas, seaborn, matplotlib. Dla MLP proszę użyć Colba 
+GPU (tensorflow). Proszę porównać kraje rozwijające się i rozwinięte. Proszę 
+przeprowadzić wybór najważniejszych cech (feature importance z lasu losowego).
+Proszę porównać wpływ poszczególnych zmiennych na wyniki (np. alcohol, schooling, 
+GDP).
+! Uwaga
+#1 Projekty zaliczeniowe proszę przygotować w google colab.
+#2 Oprócz programu proszę przygotować raport z wykonania projektu, który będzie 
+przechowywał dokładne informacje o charakterze zbioru, na którym zostały dokonane 
+obliczenia (tabela z pierwszymi pięcioma przykładami w tablicy, rozkład cech, itp.). W 
+raporcie powinna znaleźć się również informacja o tym, w jaki sposób wybrane 
+algorytmy ml przetwarzają dane wejściowe. Rozdział dot. optymalizacja algorytmów i 
+ich testowania dla różnych wartości parametrów również powinien się tu znaleźć. 
